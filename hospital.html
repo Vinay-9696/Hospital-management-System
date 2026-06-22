@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital registry form></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Patient Registration form</h1>
+    <div>
+    <form action="/register" method="post">
+        <label>Patient name:</label>
+        <input type="text" name="patientName">
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age">
+        <br><br>
+        <label>Admission Date:</label>
+        <input type="date" name="date">
+        <br><br>
+        <label>Illness/Diagnosis</label>
+        <select>
+            <option value="Typhoid">Typhoid</option>
+            <option value="Dibities">Dibities</option>
+            <option value="Blood Pressure">Blood Pressure</option>
+            <option value="Maleria">Maleria</option>
+            <option value="Migrane">Migrane</option>
+        </select>
+        <br><br>
+       <h2> <button type="submit">Registerd patient</button></h2>
+    </form>
+    </div>
+    <br><br>
+   <h3> <a href="/patients">View Registerd patient</a></h3>
+    
+</body>
+</html>
